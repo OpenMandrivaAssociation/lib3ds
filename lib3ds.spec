@@ -18,6 +18,11 @@ Patch1:		lib3ds-1.3.0-lib3ds-mesh.c.diff
 Patch2:		lib3ds-1.2.0-pkgconfig.diff
 Patch3:		lib3ds-1.3.0-automake-1.13.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 lib3ds is a free ANSI-C library for working with the popular "3ds" 3D model
 format.
